@@ -1,46 +1,47 @@
-{"updated":"29 November 2026","note":"Advent starts today and Cyber Monday is tomorrow, so shoppers are locking in deal-priced tech and advent-style treats ahead of early delivery cut-offs.",
+{"updated":"30 November 2026","note":"It's Cyber Monday, so the last big deal day of the season is pulling tech, kitchen kit and beauty sets forward before December delivery cut-offs.",
 "groups":[
-{"title":"Cyber Monday eve tech","why":"Deal prices are holding through the weekend, keeping gadgets top of best-seller charts.","items":[
-{"n":"Noise-cancelling wireless earbuds","b":3,"tag":"Cyber deal","k":["tech","music","fitness"]},
+{"title":"Cyber Monday tech deals","why":"Final-day discounts are keeping gadgets at the top of best-seller charts.","items":[
+{"n":"Noise-cancelling over-ear headphones","b":4,"tag":"Cyber deal","k":["tech","music","travel"]},
 {"n":"Retro handheld games console","b":3,"tag":"Retro gaming","k":["gaming","tech"]},
 {"n":"Smart fitness ring","b":5,"tag":"Wellness tech","k":["fitness","tech"]},
 {"n":"Instant print camera","b":3,"tag":"Gen Z favourite","k":["photo","sentimental"]},
 {"n":"Mini portable projector","b":4,"tag":"Movie night","k":["film","tech","home"]},
-{"n":"E-ink e-reader with warm light","b":4,"tag":"Reader's pick","k":["books","tech","travel"]}]},
-{"title":"Advent and countdown calendars","why":"First Sunday of Advent has sparked a last rush for 24-door treats beyond chocolate.","items":[
+{"n":"Bluetooth item tracker four-pack","b":3,"tag":"Cyber deal","k":["tech","travel"]},
+{"n":"E-ink e-reader with warm light","b":4,"tag":"Reader's pick","k":["books","tech"]}]},
+{"title":"Kitchen and hosting upgrades","why":"Big-ticket kitchen kit is at its lowest price of the year today.","items":[
+{"n":"Dual-zone air fryer","b":4,"tag":"Cyber deal","k":["cook","home"]},
+{"n":"Burr coffee grinder","b":3,"tag":"Coffee upgrade","k":["coffee","cook"]},
+{"n":"Countertop pizza oven","b":5,"tag":"Pizza night","k":["cook","food","outdoors"]},
+{"n":"Cocktail smoker kit","b":2,"tag":"Home bar","k":["drinks"]},
+{"n":"Artisan chocolate tasting box","b":2,"tag":"Foodie treat","k":["food"]},
+{"n":"Hot sauce tasting set","b":2,"tag":"Spicy pick","k":["food","funny"]}]},
+{"title":"Beauty and self-care sets","why":"Gift sets and advent calendars are discounted and selling out fast.","items":[
 {"n":"Skincare advent calendar","b":4,"tag":"Advent rush","k":["beauty"]},
-{"n":"Craft beer advent calendar","b":4,"tag":"Advent rush","k":["drinks"]},
-{"n":"Hot sauce advent calendar","b":3,"tag":"Spicy pick","k":["food","funny"]},
-{"n":"Building brick advent calendar","b":3,"tag":"Kids favourite","k":["toys","puzzles"]},
-{"n":"Tea and coffee sampler calendar","b":2,"tag":"Cosy countdown","k":["coffee","drinks"]},
-{"n":"Mini jigsaw advent calendar","b":2,"tag":"Puzzle craze","k":["puzzles"]}]},
-{"title":"Personalised and handmade","why":"Makers are flagging order cut-offs, pushing custom gifts to the front of the queue.","items":[
+{"n":"Heated eyelash curler","b":1,"tag":"TikTok viral","k":["beauty"]},
+{"n":"Satin pillowcase and scrunchie set","b":2,"tag":"Self-care","k":["beauty","home"]},
+{"n":"High-speed hair styler dupe","b":4,"tag":"Dupe deal","k":["beauty","tech"]},
+{"n":"Lip oil trio","b":2,"tag":"TikTok viral","k":["beauty","fashion"]}]},
+{"title":"Personalised and handmade","why":"Etsy makers are flagging custom order cut-offs, so personalised gifts need ordering now.","items":[
 {"n":"Personalised football print","b":2,"tag":"Personalised","k":["sport","sentimental"]},
 {"n":"Custom pet portrait illustration","b":3,"tag":"Etsy best seller","k":["pets","sentimental"]},
 {"n":"Engraved birth-flower necklace","b":3,"tag":"Personalised","k":["fashion","sentimental"]},
 {"n":"Personalised family recipe cutting board","b":3,"tag":"Keepsake","k":["cook","sentimental"]},
 {"n":"Custom star map print","b":2,"tag":"Romantic","k":["sentimental","home"]},
 {"n":"Embroidered initial jumper","b":3,"tag":"Personalised","k":["fashion"]}]},
-{"title":"Foodies, cooks and hosts","why":"Hosting season is close, so kitchen kit and tasting boxes are selling fast.","items":[
-{"n":"Dual-zone air fryer","b":4,"tag":"Cyber deal","k":["cook","home"]},
-{"n":"Artisan chocolate tasting box","b":2,"tag":"Foodie treat","k":["food"]},
-{"n":"Cocktail smoker kit","b":2,"tag":"Home bar","k":["drinks"]},
-{"n":"Burr coffee grinder","b":3,"tag":"Coffee upgrade","k":["coffee","cook"]},
-{"n":"Cast-iron pizza pan and peel set","b":3,"tag":"Pizza night","k":["cook","food","outdoors"]}]},
-{"title":"Cosy home, beauty and garden","why":"Cold snaps keep comfort gifts and self-care sets in steady demand.","items":[
+{"title":"Cosy home and garden","why":"Cold weather keeps comfort and wildlife gifts in steady demand.","items":[
 {"n":"Wearable fleece blanket hoodie","b":2,"tag":"TikTok viral","k":["home","fashion","funny"]},
-{"n":"Heated eyelash curler","b":1,"tag":"TikTok viral","k":["beauty"]},
-{"n":"Satin pillowcase and scrunchie set","b":2,"tag":"Self-care","k":["beauty","home"]},
 {"n":"Bird feeder with camera","b":4,"tag":"Garden tech","k":["garden","tech","photo"]},
 {"n":"Indoor herb growing kit","b":2,"tag":"Green gift","k":["garden","cook","eco"]},
-{"n":"Reusable beeswax wrap set","b":1,"tag":"Eco swap","k":["eco","home"]}]},
-{"title":"Stocking fillers and kids","why":"Collectibles and screen-free play top toy charts this year.","items":[
+{"n":"Reusable beeswax wrap set","b":1,"tag":"Eco swap","k":["eco","home"]},
+{"n":"Craft beer advent calendar","b":4,"tag":"Advent rush","k":["drinks"]}]},
+{"title":"Stocking fillers, kids and hobbies","why":"Collectibles, screen-free play and craft kits lead the toy and hobby charts.","items":[
 {"n":"Blind-box collectible figure","b":1,"tag":"Collectible craze","k":["toys","funny"]},
 {"n":"Magnetic building tiles set","b":3,"tag":"Top toy","k":["toys","puzzles"]},
 {"n":"1000-piece illustrated jigsaw","b":2,"tag":"Puzzle craze","k":["puzzles","home"]},
 {"n":"Crochet beginner kit","b":2,"tag":"Craft revival","k":["crafts"]},
-{"n":"Mini screwdriver precision tool set","b":2,"tag":"Handy pick","k":["diy","tech","cars"]},
-{"n":"Book-themed scratch-off reading poster","b":1,"tag":"BookTok","k":["books","funny"]}]},
+{"n":"Precision screwdriver tool set","b":2,"tag":"Handy pick","k":["diy","tech","cars"]},
+{"n":"Book-themed scratch-off reading poster","b":1,"tag":"BookTok","k":["books","funny"]},
+{"n":"Insulated sports water bottle","b":2,"tag":"Gym staple","k":["fitness","sport","outdoors"]}]},
 {"title":"Experiences and days out","why":"Gifting time over things keeps experience vouchers climbing.","items":[
 {"n":"Track day driving experience","b":5,"tag":"Bucket list","k":["cars","exp"],"exp":true},
 {"n":"Pottery wheel taster class","b":3,"tag":"Make it yourself","k":["crafts","exp"],"exp":true},
